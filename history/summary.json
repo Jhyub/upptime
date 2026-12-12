@@ -4,22 +4,23 @@
     "url": "https://naru.jhyub.dev",
     "icon": "https://icons.duckduckgo.com/ip3/naru.jhyub.dev.ico",
     "slug": "naru",
-    "status": "up",
+    "status": "down",
     "uptime": "99.76%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.78%",
     "time": 582,
-    "timeDay": 581,
-    "timeWeek": 519,
-    "timeMonth": 543,
+    "timeDay": 0,
+    "timeWeek": 504,
+    "timeMonth": 542,
     "timeYear": 576,
     "dailyMinutesDown": {
       "2026-01-04": 24,
       "2026-07-02": 8,
       "2026-07-01": 349,
-      "2026-07-06": 779
+      "2026-07-06": 779,
+      "2026-12-12": 10
     }
   },
   {
@@ -27,21 +28,22 @@
     "url": "https://naru.jhyub.dev/naru/naru.db",
     "icon": "https://icons.duckduckgo.com/ip3/naru.jhyub.dev.ico",
     "slug": "naru-naru",
-    "status": "up",
+    "status": "down",
     "uptime": "99.77%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.79%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.78%",
     "time": 332,
-    "timeDay": 604,
-    "timeWeek": 488,
-    "timeMonth": 511,
+    "timeDay": 0,
+    "timeWeek": 474,
+    "timeMonth": 508,
     "timeYear": 390,
     "dailyMinutesDown": {
       "2026-07-02": 8,
       "2026-07-01": 344,
-      "2026-07-06": 775
+      "2026-07-06": 775,
+      "2026-12-12": 5
     }
   },
   {
@@ -49,17 +51,19 @@
     "url": "https://naru.jhyub.dev/ogc/ogc.db",
     "icon": "https://icons.duckduckgo.com/ip3/naru.jhyub.dev.ico",
     "slug": "naru-ogc",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1024,
-    "timeDay": 1203,
-    "timeWeek": 995,
+    "timeDay": 0,
+    "timeWeek": 975,
     "timeMonth": 1024,
     "timeYear": 1024,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 0
+    }
   }
 ]
